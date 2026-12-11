@@ -1,0 +1,23 @@
+item,value,source
+price_close_2026_12_10,79.54,Seeking Alpha close 4:00 PM 10 Dec 2026 (earlier versions used a dividend-adjusted 79.09)
+diluted_shares_q3_2026_thousands,52883,Q3 2026 10-Q
+cash_2026_09_30_musd,437.1,Q3 2026 release
+special_dividend_musd,106,Q3 2026 release (about $106 million)
+regular_dividend_q4_musd,4.2,0.08 x 52.8m shares
+senior_notes_musd,156.517,Q3 2026 10-Q Note 5
+finance_leases_musd,77.602,Q3 2026 10-Q
+ust10y_pct,5.01,FRED DGS10 2026-12-08
+erp_pct,4.62,Damodaran implied ERP 1 Dec 2026
+plv_2026_27_usd_per_mt,233,Resources and Energy Quarterly Sept 2026 Table 1.2
+plv_2030_31_usd_per_mt,225,Resources and Energy Quarterly Sept 2026 Table 1.2
+street_eps_2027,7.76,Seeking Alpha consensus 10 Dec 2026 (6 analysts; range 3.99 to 11.12)
+street_rev_2027_busd,2.26,Seeking Alpha consensus 10 Dec 2026
+recoverable_reserves_mt,179.3,10-Q Q3 2026 (three operating mines)
+blue_creek_resources_mt,54.0,10-Q Q3 2026
+e45x_q1_2026_musd,8.4,10-Q Q1 2026
+e45x_q2_2026_musd,9.7,10-Q Q2 2026
+e45x_q3_2026_musd,10.8,10-Q Q3 2026
+inventory_sale_tons_k,550,Q3 2026 call
+inventory_sale_price_drag_per_st,8,Q3 2026 call (about $8 per ton)
+inventory_sale_ebitda_drag_musd,27,Q3 2026 call (about $27 million)
+breakeven_inflation_10y_pct,2.11,FRED T10YIE 2026-12-09

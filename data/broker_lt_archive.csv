@@ -1,0 +1,9 @@
+edition,lt_median_real,real_base_year,fc_y1_year,fc_y1,fc_y2_year,fc_y2,source
+Dec 2015/Jan 2016,133.3,2016,2016,84.0,2017,92.5,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2016/coal-price-fx-consensus-forecast-december-2015-january-2016.pdf
+Dec 2016/Jan 2017,109.8,2017,2017,200.0,2018,125.0,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2017/coal-price-fx-consensus-forecast-december-2016-january-2017.pdf
+Dec 2019/Jan 2020,137.5,2020,2020,153.0,2021,153.0,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2020/coal-price-fx-consensus-forecast-december-2019-january-2020.pdf
+Dec 2020/Jan 2021,140.0,2021,2021,134.5,2022,146.3,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2021/coal-price-fx-market-forecast-december-2020-january-2021.pdf
+Dec 2023/Jan 2024,182.5,2024,2024,250,2025,216,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2024/coal-price-fx-market-forecast-december-2023-january-2024.pdf
+Dec 2024/Jan 2025,196.2,2025,2025,215,2026,214,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2025/coal-price-fx-market-forecast-december-2024-january-2025.pdf
+Dec 2025/Jan 2026,195.1,2026,2026,201,,,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2026/coal-price-fx-market-forecast-december-2025-january-2026.pdf.coredownload.inline.pdf
+Sep/Oct 2026,202.5,2026,2027,228,2028,220,https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2026/coal-price-fx-market-forecast-september-october-2026.pdf.coredownload.inline.pdf

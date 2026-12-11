@@ -1,0 +1,47 @@
+mine_id,mine,producer,grade,last4q_st,grade_source
+0101401,No 7 Mine,Warrior,low-vol,4985281,Mine 7 TRS YE2024: market placement based on PLV indices; volatile matter 21.58%
+0103448,Blue Creek Mine No. 1,Warrior,high-vol,4984715,Q3 2026 call: High Vol A inventories from Blue Creek start-up
+4404856,Buchanan Mine #1,Coronado,low-vol,4081922,Buchanan TRS YE2024: suitable for the low-volatile metallurgical coal markets
+4609192,LEER MINE,Core,high-vol,3889892,Arch 10-K FY2020: Leer has primarily High-Vol A coal in the Lower Kittanning seam
+0101247,No 4 Mine,Warrior,mid-vol,3319241,"Mine 4 TRS YE2022: volatile matter 27.06%, priced off PLV and mid-vol indices; volatiles rising"
+4604168,Leer South Mine,Core,high-vol,2891095,Leer South TRS YE2023: suitable for the high-volatile metallurgical coal markets
+4407223,DEEP MINE 41,Alpha,mid-vol,2139784,Virginia TRS YE2024: Deep Mine 41 and 44 produce a Mid-Vol product
+4609522,ROAD FORK #52 MINE,Alpha,low-vol,1849531,Kepler TRS YE2022: Road Fork #52 produces low-volatile met coal
+4609475,Workman Creek Surface,Alpha,not classified,1766014,no mine-level quality statement found
+4605252,BECKLEY POCAHONTAS MINE,Core,low-vol,1192402,Arch 10-K FY2020: Beckley extracts Low-Volatile coal in the Pocahontas No. 3 seam
+4609029,Mountaineer II Mine,Core,not classified,1096987,no mine-level quality statement found
+4609575,Lynn Branch No. 2 Mine,Alpha,high-vol,1085827,Alpha 10-K FY2024: Aracoma produces primarily High-Vol B
+4609054,Republic Energy,Alpha,not classified,985794,no mine-level quality statement found
+4609375,Glen Alum Tunnel Mine,Alpha,mid-vol,829939,Marfork TRS: the Glen Alum mine produces a Mid-Volatile product
+4608878,AFFINITY MINE,Metinvest,not classified,797876,no mine-level quality statement found
+4609212,PANTHER EAGLE MINE,Alpha,high-vol,758952,Alpha 10-K FY2024: Marfork underground mines produce High-Vol A from the Eagle seam
+4609026,Ewing Fork No. 1 Surface Mine,Alpha,not classified,755001,no mine-level quality statement found
+4608663,Stonecoal Branch Mine No. 2,Ramaco,high-vol,754047,Ramaco 10-K FY2025: Elk Creek (Logan County) produces High-Vol A and B
+4609574,Davy Branch Mine,Alpha,high-vol,680644,Alpha 10-K FY2024: Aracoma produces primarily High-Vol B
+4609550,BLACK EAGLE,Alpha,high-vol,641575,Alpha 10-K FY2024: Marfork underground mines produce High-Vol A from the Eagle seam
+4609533,Berwind Deep Mine,Ramaco,low/mid-vol,544840,Ramaco 10-K FY2025: Berwind produces low-volatile and mid-volatile coal
+4609611,Cedar Grove Mine No 3,Alpha,high-vol,540052,Alpha 10-K FY2024: Aracoma produces primarily High-Vol B
+4609111,Rolling Thunder Mine,Alpha,not classified,520985,no mine-level quality statement found
+4609541,NO. 2 GAS,Ramaco,high-vol,488501,Elk Creek complex (Logan County)
+4407163,88 Strip,Alpha,high-vol,453085,Virginia TRS YE2024: 88 Strip produces High Vol-A
+4608787,Jerry Fork Eagle,Alpha,not classified,441119,no mine-level quality statement found
+4608932,Kingston No. 2,Alpha,not classified,410583,no mine-level quality statement found
+4609614,Crucible Deep Mine,Ramaco,high-vol,407019,Elk Creek complex (Logan County)
+4609569,Itmann No 5,Core,not classified,376785,no mine-level quality statement found
+4609602,Michael Powellton  Deep Mine,Ramaco,high-vol,346222,Elk Creek complex (Logan County)
+4407308,DEEP MINE 44,Alpha,mid-vol,332430,Virginia TRS YE2024: Deep Mine 41 and 44 produce a Mid-Vol product
+1519557,HWM No. 3,Ramaco,not classified,208107,no mine-level quality statement found
+4609578,Ram Surface Mine No. 3,Ramaco,not classified,194670,no mine-level quality statement found
+4609219,Highwall Miner No.1,Ramaco,high-vol,184265,Elk Creek complex (Logan County)
+4609638,Highwall Miner No. 2,Ramaco,low-vol,163852,Ramaco 10-K FY2025: Maben produces low-volatile coal
+4607491,Bishop Surface,Alpha,not classified,160771,no mine-level quality statement found
+4609537,Ram Surface Mine No. 1,Ramaco,high-vol,151420,Elk Creek complex (Logan County)
+4407162,Big Creek Surface,Ramaco,mid/high-vol,91249,Ramaco 10-K FY2025: Knox Creek produces mid and high-volatile coal
+4609631,KINGSTON SEWELL,Alpha,not classified,90029,no mine-level quality statement found
+4407433,DEEP MINE 46,Alpha,not classified,86487,no mine-level quality statement found
+4609084,Laurel Fork Mine,Ramaco,low/mid-vol,66361,Ramaco 10-K FY2025: Berwind complex (McDowell County)
+4609409,SHM 12-66,Alpha,not classified,66244,no mine-level quality statement found
+4607938,"Black Castle Mining Company, LLC",Alpha,not classified,58714,no mine-level quality statement found
+4609637,Maben Surface,Ramaco,low-vol,26925,Ramaco 10-K FY2025: Maben produces low-volatile coal
+4609204,Reylas Surface Mine,Alpha,not classified,24381,no mine-level quality statement found
+4609640,CHECKMATE POWELLTON,Alpha,high-vol,2288,Alpha 10-K FY2024: Elk Run Checkmate Powellton produces High-Vol B

@@ -1,0 +1,6 @@
+mine,reserves_mt,resources_mt,volatile_matter_pct,product,reserve_price_deck,source
+Mine 4,45.8,,30.0,High Vol A,$168-322/mt High Vol A,2025 10-K Item 2 (reserves at 31 Dec 2025)
+Mine 7,44.3,,23.0,Premium low-vol,98% of PLV ($229-329/mt),2025 10-K Item 2 (reserves at 31 Dec 2025)
+Blue Creek,89.2,54.0,32.0,High Vol A,$168-209/mt High Vol A,2025 10-K Item 2 (reserves at 31 Dec 2025)
+Other,6.9,,,,,2025 10-K Item 2 (reserves at 31 Dec 2025)
+BLM leases,48,,,High Vol A,,2025 10-K Item 1: about 48 million metric tons of additional reserves from new federal (BLM) leases; optionality at Blue Creek and Mine No. 4; not assigned to a mine; read as outside the 179.3 Mt (90.1 + 89.2 = 179.3)

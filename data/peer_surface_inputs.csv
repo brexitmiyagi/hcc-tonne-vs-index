@@ -1,0 +1,80 @@
+ticker,item,value,source
+HCC,realized_q3,151.56,Warrior Q3 2026 net price $143.56 plus the $8 one-off inventory sale drag (call); per short ton
+HCC,cost_q3,104.98,Warrior Q3 2026 release; per short ton
+HCC,tons,13.29,MSHA last four quarters
+HCC,life_tons,184.4,10-K reserves less 2026 output (short tons)
+HCC,sga,80,2026 guidance midpoint
+HCC,capex,110,2026 sustaining capex guidance midpoint
+HCC,tax,0.14,FDDEI rate per 10-Q
+HCC,w_low,0.32,Q3 2026 call: 32% premium low-vol and 68% High Vol A
+HCC,fixed_2027_tons,0,none disclosed
+HCC,fixed_2027_price,0,
+HCC,shares_m,52.883,Q3 2026 10-Q diluted
+HCC,price,79.54,Seeking Alpha close 10 Dec 2026
+HCC,debt,234.1,Q3 2026 10-Q senior notes $156.5m plus finance leases $77.6m
+HCC,cash,326.9,Q3 2026 cash $437.1m less the $106m special dividend and $4.2m regular dividend
+HCC,beta24,1.101,Seeking Alpha 24-month beta
+AMR,realized_q3,121.09,Alpha Q3 2026 release: met coal sales realization per ton
+AMR,cost_q3,106.93,Alpha Q3 2026 release: met cost of coal sales per ton
+AMR,tons,13.6,2027 guidance midpoint
+AMR,life_tons,294.5,six FY2025 technical reports
+AMR,sga,56,2027 guidance midpoint
+AMR,capex,155,2027 guidance midpoint
+AMR,tax,0.21,US statutory (my assumption)
+AMR,w_low,0.30,Q3 2026 index-priced tons: Australian-indexed 22% vs other export 51% of all tons
+AMR,fixed_2027_tons,3.5,Q3 2026 release: 2027 domestic committed
+AMR,fixed_2027_price,135.48,Q3 2026 release
+AMR,shares_m,12.662,Seeking Alpha market cap $1734.6m at $136.99 (9 Dec)
+AMR,price,129.55,Seeking Alpha close 10 Dec 2026
+AMR,debt,10.6,Q3 2026 release
+AMR,cash,334.1,Q3 2026 release
+AMR,beta24,1.401,Seeking Alpha 24-month beta
+METC,realized_q3,120,Ramaco Q3 2026 release: revenue per ton sold FOB mine
+METC,cost_q3,104,Ramaco Q3 2026 release: cash cost per ton sold
+METC,tons,3.55,2026 production guidance midpoint
+METC,life_tons,81.45,85 Mt in FY2025 10-K less 2026 production
+METC,sga,31.1,met coal cash SG&A 9M 2026 $23.3m annualized
+METC,capex,40.5,my assumption: Alpha's capex per ton
+METC,tax,0.21,US statutory (my assumption)
+METC,w_low,0.22,MSHA last four quarters: Berwind complex (Berwind Deep and Laurel Fork) and Maben mines as a share of Ramaco output; 10-K says Berwind is low and mid-vol and Maben low-vol
+METC,fixed_2027_tons,1.7,Q3 2026 release
+METC,fixed_2027_price,139,Q3 2026 release
+METC,shares_a_m,51.875,10-Q cover 4 Aug 2026 Class A
+METC,shares_b_m,11.513,10-Q cover 4 Aug 2026 Class B
+METC,price_a,5.59,Seeking Alpha close 10 Dec 2026
+METC,price_b,3.23,Seeking Alpha close 10 Dec 2026
+METC,debt,468.5,Q3 2026 release long-term debt $453.6m plus finance leases $14.9m
+METC,cash,233.0,Q3 2026 release
+METC,beta24,1.849,Seeking Alpha 24-month beta
+CNR,realized_q3,124.06,Core Q3 2026 release (SEC exhibit 99.1 https://www.sec.gov/Archives/edgar/data/0001710366/000171036626000067/cnrq32026er-exhibit991.htm): coking coal realization per ton
+CNR,cost_q3,92.92,Core Q3 2026 release: met segment cash cost per ton
+CNR,tons,9.25,2026 coking guidance midpoint 9.0-9.5 Mt
+CNR,life_tons,185,my assumption: 20 years at the run rate (reserves not checked)
+CNR,sga,28.7,cash G&A guidance midpoint $92.5m times the met segment's 31% of Q3 coal revenue
+CNR,capex,108.5,capex guidance midpoint $350m times 31%
+CNR,tax,0.21,US statutory (my assumption; cash tax guided 0-5%)
+CNR,w_low,0.13,MSHA last four quarters: Beckley (low-vol) as a share of Leer Leer South Beckley Itmann and Mountaineer II
+CNR,fixed_2027_tons,0,2.4 Mt of 2027 North American business at an undisclosed fixed price; treated as index-linked
+CNR,fixed_2027_price,0,
+CNR,shares_m,48.9,Q3 2026 release (CEO)
+CNR,price,75.25,Seeking Alpha close 10 Dec 2026
+CNR,net_debt,11.8,Seeking Alpha TEV less market cap 9 Dec 2026
+CNR,nonmet_ebitda,476.3,Q3 2026 run rate x4: High CV thermal 8.2 Mt x $15.14 and PRB 13.5 Mt x $0.80 margins less the rest of cash G&A ($63.8m); terminal excluded
+CNR,nonmet_liab,0,ARO not checked
+CNR,beta24,0.657,Seeking Alpha 24-month beta
+BTU,realized_q3,164.83,Peabody Q3 2026 release: seaborne met revenue per ton
+BTU,cost_q3,162.45,Peabody Q3 2026 release: seaborne met costs per ton
+BTU,tons,9.0,2026 guidance midpoint 8.9-9.1
+BTU,life_tons,180,my assumption: 20 years at the run rate (reserves not checked)
+BTU,sga,38,2026 SG&A guidance $115m times seaborne met's 33% of 9M revenue
+BTU,capex,99,2026 capex guidance $300m times 33%
+BTU,tax,0.30,Australian rate (my assumption)
+BTU,w_low,1.0,priced off the premium HCC index at about 70% (company guidance); US High Vol A relativity not relevant
+BTU,fixed_2027_tons,0,
+BTU,fixed_2027_price,0,
+BTU,shares_m,121.9,Seeking Alpha market cap $1948.0m at $15.98 (9 Dec)
+BTU,price,15.36,Seeking Alpha close 10 Dec 2026
+BTU,net_debt,-137.7,Q3 2026 cash $434.3m less debt $296.6m
+BTU,nonmet_ebitda,306.9,9M 2026 thermal segment EBITDA $287.9m annualized less the rest of SG&A ($77m)
+BTU,nonmet_liab,687.2,ARO less current portion (mostly US thermal)
+BTU,beta24,1.254,Seeking Alpha 24-month beta

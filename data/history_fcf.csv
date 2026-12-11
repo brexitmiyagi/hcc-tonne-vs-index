@@ -1,0 +1,6 @@
+year,cfo_musd,capex_ppe_musd,capex_mining_assets_musd,diluted_shares_m,yearend_close,source
+2017,434.512,92.625,0,52.806,25.15,SEC XBRL companyfacts; close from Yahoo chart API
+2018,559.396,101.620,8.937,52.918,24.11,SEC XBRL companyfacts; close from Yahoo chart API
+2019,532.814,107.278,23.392,51.493,21.13,SEC XBRL companyfacts; close from Yahoo chart API
+2020,112.626,87.488,27.093,51.168,21.32,SEC XBRL companyfacts; close from Yahoo chart API
+2021,351.543,57.893,13.462,51.445,25.71,SEC XBRL companyfacts; close from Yahoo chart API

@@ -1,0 +1,29 @@
+ticker,item,value,source
+HCC,realized_q3_2026_per_st,151.56,Q3 2026 net price $143.56 plus the $8 one-off inventory sale drag (call)
+HCC,cash_cost_q3_2026_per_st,104.98,Q3 2026 release
+HCC,tons_mst,13.29,MSHA last four quarters (msha_check.py)
+HCC,reserves_mst,184.4,179.3 Mt reserves at end 2025 in short tons less 2026 output (MSHA 9M annualized)
+HCC,sga_musd,80,2026 guidance midpoint
+HCC,capex_musd,110,2026 sustaining capex guidance midpoint
+HCC,tax_rate,0.14,FDDEI rate per 10-Q
+HCC,net_cash_musd,92.8,30 Sep 2026 cash less special dividend less notes and finance leases
+HCC,tev_musd,4188,Seeking Alpha 11 Dec 2026
+AMR,realized_q3_2026_per_st,121.09,Alpha Q3 2026 release: non-GAAP coal sales realization Met segment
+AMR,cash_cost_q3_2026_per_st,106.93,Alpha Q3 2026 release: non-GAAP cost of coal sales per ton (met)
+AMR,tons_mst,13.6,Alpha 2027 guidance midpoint met shipments 13.1-14.1
+AMR,reserves_mst,294.5,Sum of six FY2025 technical reports (Aracoma 35.12 Elk Run 27.85 Kepler 36.16 Kingston 33.32 Marfork 96.80 Virginia 65.24 short tons)
+AMR,sga_musd,56,Alpha 2027 guidance midpoint ($53-59m)
+AMR,capex_musd,155,Alpha 2027 capex guidance midpoint ($145-165m)
+AMR,tax_rate,0.21,US statutory rate (my assumption)
+AMR,net_cash_musd,323.5,Alpha 30 Sep 2026 cash $334.1m less debt $10.6m
+AMR,tev_musd,1411,Seeking Alpha 11 Dec 2026
+both,plv_q3_2026_per_st,225,Warrior Q3 2026 call
+METC,realized_q3_2026_per_st,120,Ramaco Q3 2026 release (SEC Exhibit 99.1): non-GAAP revenue per ton sold FOB mine
+METC,cash_cost_q3_2026_per_st,104,Ramaco Q3 2026 release: non-GAAP cash cost per ton sold FOB mine (diesel at $5.85 a gallon)
+METC,tons_mst,3.55,Ramaco 2026 production guidance midpoint 3.5-3.6 Mt (Q3 2026 release)
+METC,reserves_mst,81.45,85 Mt reserve tons in the FY2025 10-K less 2026 production guidance midpoint
+METC,sga_musd,31.1,Met coal segment cash SG&A 9M 2026 $23.3m annualized (Q3 2026 release); rare earths SG&A excluded
+METC,capex_musd,40.5,My assumption: Alpha's 2027 capex per ton ($11.4) times Ramaco tons; Ramaco gives no maintenance split
+METC,tax_rate,0.21,US statutory rate (my assumption)
+METC,net_cash_musd,-235.5,30 Sep 2026 cash $233.0m less long-term debt $453.6m less finance leases $14.9m (Q3 2026 release)
+METC,tev_musd,576.1,Seeking Alpha 10 Dec 2026 combined market cap $340.64m plus net debt; Brook Mine rare earths valued at zero

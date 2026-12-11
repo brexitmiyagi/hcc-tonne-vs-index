@@ -1,0 +1,5 @@
+company,item,value,source
+HCC,trs_npv_sum_busd,7.7,Mine 7 3.7 (end-2024 report) + Mine 4 2.5 (end-2025) + Blue Creek 1.5 (end-2022); 9% discount; escalating price decks
+HCC,trs_discount_rate_pct,9,Warrior technical report summaries
+AMR,trs_npv_sum_busd,1.3677,Sum of six FY2025 technical report summaries (Aracoma 197.1 Elk Run 27.7 Kepler 236.1 Kingston 349.1 Marfork 259.3 Virginia 298.4 $m); each read verbatim from Sec. 1.10.1 (Kingston 1.9.1)
+AMR,trs_discount_rate_pct,15.8,Alpha FY2025 technical report summaries (flat long-term port prices $169-191 per short ton)

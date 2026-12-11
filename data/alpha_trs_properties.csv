@@ -1,0 +1,7 @@
+property,product_driver,lom_tons_k,y2025q4_k,y2026_k,y2027_k,y2028_k,y2029_k,y2030_k,revenue_k,ebitda_k,capex_k,source
+Kepler,low,36410,526,2059,1896,1827,1860,1856,5219661,1205991,523627,Alpha FY2025 10-K exhibit 96 Kepler TRS Table 1-4; netback $143.36 low-vol (Sec. 16)
+Aracoma,high,35694,540,2219,2880,2659,2609,2774,4286412,778070,278690,Aracoma TRS Table 1-4; netback $120.09 high-vol
+Elk Run,high,27847,0,0,0,385,1154,1230,3448121,698369,297683,Elk Run TRS Table 1-4; netback $123.82 high-vol (production starts 2028)
+Kingston,mixed,34166,995,3152,3719,3971,4401,4144,4257906,1047024,244945,Kingston TRS Table 1-4; netbacks $128.45 mid-vol and $134.98 high-vol
+Marfork,high,98005,1600,4395,4732,4699,4596,5540,12600332,2129374,1112919,Marfork TRS Table 1-4; netback $133.00 high-vol
+Virginia,mixed,65739,859,3097,3316,3167,2609,2477,8711997,1932711,692067,Virginia properties TRS Table 1-4; netback $132.52 high- and mid-vol

@@ -1,0 +1,32 @@
+item,year_or_area,value,unit,source
+clean_production,2025,4.82,Mt (sum of quarters),Mine No. 7 TRS (FY2024 10-K exhibit 96.1) Table 13-1
+clean_production,2026,4.79,Mt (sum of quarters),Table 13-1
+clean_production,2027,4.78,Mt,Table 13-1
+clean_production,2028,4.86,Mt,Table 13-1
+clean_production,2029,5.16,Mt,Table 13-1
+clean_production,2030,4.23,Mt,Table 13-1
+clean_production,2031,3.82,Mt,Table 13-1
+clean_production,2032,5.11,Mt,Table 13-1
+clean_production,2033,5.72,Mt,Table 13-1
+clean_production,2034,3.28,Mt,Table 13-1
+clean_production,2035,2.05,Mt,Table 13-1
+clean_production,2036,0.66,Mt,Table 13-1
+clean_production,2037,0.35,Mt,Table 13-1
+clean_production,2038,0.34,Mt,Table 13-1
+clean_production,2039,0.05,Mt,Table 13-1
+reserves,Area 1 Northwest,10.81,Mt clean proven+probable excl. adverse,Mine No. 7 TRS reserve table (section 12)
+reserves,Area 2 North Central,6.10,Mt,same
+reserves,Area 3 Northeast,18.32,Mt,same
+reserves,Area 4 South,3.40,Mt,same
+reserves,Area 5 Far North,6.35,Mt,same
+reserves,Area 7 Central,4.10,Mt,same
+volatile_matter,Area 2 North Central channel 2024,24.14,% dry,Table 10-1
+volatile_matter,Area 2 North Central core holes,23.82,% dry,Table 10-1
+volatile_matter,Area 3 Northeast channel 2024,20.61,% dry,Table 10-1
+volatile_matter,Area 3 Northeast core holes,20.37,% dry,Table 10-1
+volatile_matter,2024 vessel samples,21.58,% dry,Table 10-1
+price_fob_vessel,2027,246.00,US$/t,Table 16-2
+price_fob_vessel,2030,275.00,US$/t,Table 16-2
+price_fob_vessel,2035,329.00,US$/t,Table 16-2
+quote,10.2,"The Property has a long history of saleable production within the low to mid-volatile metallurgical markets, which is expected to change to high-volatile placement as development and longwall mining continue in the North reserve area. Degradation of coking coal characteristics over time is not anticipated to be an issue.",text,section 10.2
+quote,16,"volatile percentages are anticipated to slightly increase over time at Mine No. 7. Warrior Met does not anticipate such variations to be of material significance to modify the PLV price basis.",text,section 16

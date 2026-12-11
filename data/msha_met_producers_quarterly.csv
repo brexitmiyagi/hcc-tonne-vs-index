@@ -1,0 +1,56 @@
+producer,year,quarter,coal_production_st
+Warrior,2024,1,2050972
+Warrior,2024,2,2171901
+Warrior,2024,3,1917333
+Warrior,2024,4,2107086
+Warrior,2025,1,2253941
+Warrior,2025,2,2309057
+Warrior,2025,3,2248340
+Warrior,2025,4,3391755
+Warrior,2026,1,3497716
+Warrior,2026,2,3346356
+Warrior,2026,3,3053410
+Alpha,2024,1,4168181
+Alpha,2024,2,4109367
+Alpha,2024,3,3710289
+Alpha,2024,4,3530171
+Alpha,2025,1,3622901
+Alpha,2025,2,3755845
+Alpha,2025,3,3856653
+Alpha,2025,4,3495162
+Alpha,2026,1,3675482
+Alpha,2026,2,3882614
+Alpha,2026,3,3626971
+Core (met mines),2024,1,1685361
+Core (met mines),2024,2,2195516
+Core (met mines),2024,3,1851188
+Core (met mines),2024,4,1654638
+Core (met mines),2025,1,1957284
+Core (met mines),2025,2,1828616
+Core (met mines),2025,3,1753108
+Core (met mines),2025,4,1549713
+Core (met mines),2026,1,1941522
+Core (met mines),2026,2,2177925
+Core (met mines),2026,3,2304229
+Ramaco,2024,1,847159
+Ramaco,2024,2,900524
+Ramaco,2024,3,972097
+Ramaco,2024,4,954102
+Ramaco,2025,1,989204
+Ramaco,2025,2,999414
+Ramaco,2025,3,945375
+Ramaco,2025,4,893089
+Ramaco,2026,1,951481
+Ramaco,2026,2,931482
+Ramaco,2026,3,851426
+Coronado,2024,1,780231
+Coronado,2024,2,945474
+Coronado,2024,3,1165750
+Coronado,2024,4,983361
+Coronado,2025,1,884581
+Coronado,2025,2,982524
+Coronado,2025,3,1139172
+Coronado,2025,4,912634
+Coronado,2026,1,1086096
+Coronado,2026,2,1216609
+Coronado,2026,3,866583

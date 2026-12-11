@@ -1,0 +1,7 @@
+band_from_aud,band_to_aud,marginal_rate,source
+0,100,0.07,Queensland Revenue Office coal royalty rates (coal sold on or after 1 July 2022) https://qro.qld.gov.au/royalty/calculate-mineral/rates/
+100,150,0.125,same
+150,175,0.15,same
+175,225,0.20,same
+225,300,0.30,same
+300,100000,0.40,same

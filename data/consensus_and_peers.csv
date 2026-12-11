@@ -1,0 +1,18 @@
+ticker,item,period,value,source
+HCC,ebitda_musd,FY2026,600.92,Seeking Alpha consensus (4 analysts) seen 11 Dec 2026
+HCC,ebitda_musd,FY2027,750.26,Seeking Alpha consensus seen 11 Dec 2026
+HCC,eps,FY2027,7.76,Seeking Alpha consensus (6 analysts) seen 11 Dec 2026
+HCC,revenue_musd,FY2027,2262.73,Seeking Alpha consensus seen 11 Dec 2026
+HCC,ebitda_musd,Q4 2026,176.67,Seeking Alpha consensus (4 analysts) seen 11 Dec 2026
+HCC,eps,Q4 2026,1.65,Seeking Alpha consensus seen 11 Dec 2026
+HCC,revenue_musd,Q4 2026,544.93,Seeking Alpha consensus seen 11 Dec 2026
+HCC,tev_musd,latest,4188,Seeking Alpha metrics seen 11 Dec 2026
+AMR,ebitda_musd,FY2027,301.06,Seeking Alpha consensus (3 analysts) seen 11 Dec 2026
+AMR,tev_musd,latest,1411,Seeking Alpha metrics seen 11 Dec 2026
+METC,ebitda_musd,FY2027,93.44,Seeking Alpha consensus seen 11 Dec 2026
+METC,tev_musd,latest,576,Seeking Alpha metrics seen 11 Dec 2026
+BTU,ebitda_musd,FY2027,670.95,Seeking Alpha consensus (3 analysts) seen 11 Dec 2026
+BTU,tev_musd,latest,1932,Seeking Alpha metrics seen 11 Dec 2026
+CNR,ebitda_musd,FY2027,870.18,Seeking Alpha consensus seen 11 Dec 2026
+CNR,tev_musd,latest,3799,Seeking Alpha metrics seen 11 Dec 2026
+HCC,short_interest_pct_float,latest,9.56,Seeking Alpha metrics seen 11 Dec 2026 (4,951,664 shares short)

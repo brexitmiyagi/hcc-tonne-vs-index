@@ -1,0 +1,22 @@
+item,value,source
+plv_oct_2026_usd_per_mt,266.2,Westpac Commodities Update Nov 2026 (October average)
+plv_17nov_2026_usd_per_mt,258.5,DrillTape 25 Nov 2026 (assessment 17 Nov)
+plv_q4_forecast_westpac_usd_per_mt,250,Westpac Commodities Update Nov 2026
+plv_q4_assumed_usd_per_mt,250,Westpac Commodity Forecasts Nov 2026: Dec-26 quarter forecast
+gross_realization_q4,0.66,CFO Q3 2026 call: 66% directionally a good place to start (shown as a cross-check only)
+tons_2026_guidance_mid_kst,13500,Q3 2026 release (13.0-14.0m short tons)
+tons_9m_2026_kst,10146,Q3 2026 release
+cash_cost_q4_assumed_per_st,102,author assumption; FY guidance $95-105; 9M $97.89; CFO said Q4 costs higher (transport royalties inflation)
+ebitda_bridge_other_musd_per_q,-12,average of (cash margin x tons - adjusted EBITDA) Q1-Q3 2026
+hva_q3_2026_avg_per_st,155,Q3 2026 call (East Coast High Vol A average)
+hva_q4_assumed_per_st,158,author assumption: Q3 average plus the $3 rise the CFO cited on the Q3 call; no Q4 average found in a source I can cite
+hva_q4_band_per_st,10,author band either side of the assumption
+mix_mine7_q4,0.32,CFO: Q4 mix should look like Q3 (32% premium low-vol)
+mix_atlantic_hva_q4,0.13,Q3 2026 split (discount_anatomy.py)
+mix_pacific_hva_q4,0.55,Q3 2026 split (discount_anatomy.py)
+pacific_gap_q3_per_st,46.98,East Coast index less Pacific netback Q3 2026 (discount_anatomy.py)
+da_9m_2026_musd,178.672,Q3 2026 10-Q (nine months)
+da_q3_2026_musd,68.106,Q3 2026 10-Q
+da_2026_guidance_low_musd,225,Q4 2025 release 2026 outlook
+da_2026_guidance_high_musd,250,Q4 2025 release 2026 outlook
+net_interest_9m_2026_musd,5.884,Q3 2026 10-Q: interest expense 13.156 less interest income 7.272

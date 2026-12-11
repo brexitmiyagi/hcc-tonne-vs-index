@@ -1,0 +1,8 @@
+deck,year,plv_usd_per_mt,source
+westpac,2027,203.5,Westpac Commodity Forecasts Nov 2026 (current at 16 Nov 2026): average of Mar-27 225 / Jun-27 203 / Sep-27 195 / Dec-27 191
+westpac,2028,193.75,Westpac: average of Mar-28 192 / Jun-28 193 / Sep-28 194 / Dec-28 196
+westpac,2029,199.0,Westpac: average of Mar-29 197 / Jun-29 198 / Sep-29 200 / Dec-29 201
+westpac,2030,204.0,Westpac: average of Mar-30 203 / Jun-30 204 / Sep-30 205 (last published quarter); after 2030 grown at breakeven inflation
+spot,2026,258.5,DrillTape 25 Nov 2026: PLV assessment 17 Nov 2026; held flat in real terms (grown at breakeven inflation)
+req,2027,233,Resources and Energy Quarterly Sept 2026 Table 1.2: metallurgical coal premium hard coking coal fob East Coast Australia nominal US$/t 2026-27 f (2025-26 was 213)
+req,2031,225,Resources and Energy Quarterly Sept 2026 Table 1.2: 2030-31 z; straight line between; after 2031 grown at breakeven inflation

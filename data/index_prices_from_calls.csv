@@ -1,0 +1,10 @@
+quarter,plv_fob_aus_per_st,hva_east_coast_per_st,hva_relativity_pct,lvhcc_relativity_pct,hva_share_of_sales_pct,source
+Q1 2024,280,,,,,Q1 2025 call (prior-year comparison)
+Q4 2024,184,,,,,Q4 2024 call
+Q1 2025,168,,,,,Q1 2025 call
+Q2 2025,167,154,92,78,,Q2 2025 call; Q2 2026 call (HVA down $11 to $143; relativity 92% to 66%)
+Q3 2025,166,141,85,82,43,Q3 2025 call; Q3 2026 call (PLV $166; HVA $141; HVA mix up 25 points to 68%)
+Q4 2025,182,,75,85,,Q4 2025 call (HVA relativity 85% to 75%)
+Q1 2026,213,144,68,81,,Q1 2026 call
+Q2 2026,216,143,66,79,,Q2 2026 call; LV HCC 79% per Q3 2026 call (up to 86% from 79% in Q2)
+Q3 2026,225,155,69,86,68,Q3 2026 call (68% High Vol A and 32% premium Low-Vol)

@@ -1,0 +1,8 @@
+year,nominal_usd_mt,basis,source
+2018,199.7,derived,Warrior FY2019 release comparatives: net price $175.74/st at 97% gross realization of the Platts index (derived index = net/realization/0.907185; approximate and probably a little low)
+2019,174.2,derived,Warrior FY2019 release: net price $154.89/st at 98% realization (derived as above)
+2020,117.8,derived,Warrior FY2020 release: net price $102.62/st at 96% realization (derived as above)
+2021,225,reported,Resources and Energy Quarterly Sep 2022 Table 5.2 spot hard coking coal fob Australia east coast ports nominal
+2024,242,reported,Resources and Energy Quarterly Dec 2025 Table 4.2
+2025,187,reported,Resources and Energy Quarterly Dec 2025 Table 4.2 (estimate)
+2026,242.7,reported,Warrior's calls Q1-Q3 2026 PLV ($213 $216 $225 per short ton converted to metric) plus Westpac Q4 2026 $250
