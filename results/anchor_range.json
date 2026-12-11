@@ -1,0 +1,60 @@
+{
+ "69": {
+  "base": 228.60483212588682,
+  "stress_min": 186.09818284256272,
+  "stress_max": 255.8567257240541,
+  "p90_cases": {
+   "all ten": 228.60483212588682,
+   "without Glencore": 236.11767066580194,
+   "without Alpha": 214.82324698301034,
+   "with Mongolia": 217.88717355059146,
+   "missing high-cost tons": 255.8567257240541
+  },
+  "grid": {
+   "all ten|0.8": 203.24560064433354,
+   "all ten|0.85": 222.19473222039704,
+   "all ten|0.9": 228.60483212588682,
+   "without Glencore|0.8": 214.17644853669265,
+   "without Glencore|0.85": 226.86141746212314,
+   "without Glencore|0.9": 236.11767066580194,
+   "without Alpha|0.8": 192.3699342296191,
+   "without Alpha|0.85": 200.83894720945224,
+   "without Alpha|0.9": 214.82324698301034,
+   "with Mongolia|0.8": 186.09818284256272,
+   "with Mongolia|0.85": 196.10829359267987,
+   "with Mongolia|0.9": 217.88717355059146,
+   "missing high-cost tons|0.8": 226.77641663268352,
+   "missing high-cost tons|0.85": 241.90179944341708,
+   "missing high-cost tons|0.9": 255.8567257240541
+  }
+ },
+ "79": {
+  "base": 208.0477387529549,
+  "stress_min": 181.766661739298,
+  "stress_max": 255.8567257240541,
+  "p90_cases": {
+   "all ten": 208.0477387529549,
+   "without Glencore": 221.18933689642023,
+   "without Alpha": 199.80711982297106,
+   "with Mongolia": 200.43083985757036,
+   "missing high-cost tons": 255.8567257240541
+  },
+  "grid": {
+   "all ten|0.8": 196.33293103485914,
+   "all ten|0.85": 201.30772465990125,
+   "all ten|0.9": 208.0477387529549,
+   "without Glencore|0.8": 198.5099691653408,
+   "without Glencore|0.85": 205.38287465246046,
+   "without Glencore|0.9": 221.18933689642023,
+   "without Alpha|0.8": 187.21064699738645,
+   "without Alpha|0.85": 194.26767580182576,
+   "without Alpha|0.9": 199.80711982297106,
+   "with Mongolia|0.8": 181.766661739298,
+   "with Mongolia|0.85": 190.20809372984814,
+   "with Mongolia|0.9": 200.43083985757036,
+   "missing high-cost tons|0.8": 205.2529482135048,
+   "missing high-cost tons|0.85": 231.3479103828882,
+   "missing high-cost tons|0.9": 255.8567257240541
+  }
+ }
+}

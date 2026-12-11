@@ -1,0 +1,27 @@
+[
+ [
+  "Earlier set-up: futures, nine-producer 90th percentile, full premium, no escalation",
+  78.6,
+  ""
+ ],
+ [
+  "Add Glencore to the curve (anchor $236/$221 to $229/$208)",
+  64.72,
+  -13.87
+ ],
+ [
+  "Public deck to 2030 instead of futures to 2028",
+  57.53,
+  -7.19
+ ],
+ [
+  "Mine 7 grade drift weighted 25%",
+  55.2,
+  -2.33
+ ],
+ [
+  "Real cost escalation 50/50 at 0% and 1% a year",
+  58.27,
+  3.06
+ ]
+]

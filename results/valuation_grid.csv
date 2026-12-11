@@ -1,0 +1,10 @@
+hva_relativity,rate_basis,rate_pct,value_per_share,value_at_rate_plus_5,value_at_rate_minus_5,vote
+today (69%),CAPM,8.3,61.64,46.8,86.45,HOLD
+today (69%),own history,25.74,28.58,24.71,33.94,SELL
+today (69%),price-implied,4.44,79.54,57.6,111.67,HOLD
+halfway back (80%),CAPM,8.3,86.91,65.54,122.7,HOLD
+halfway back (80%),own history,25.74,39.41,33.88,47.07,SELL
+halfway back (80%),price-implied,9.77,79.54,60.95,110.1,HOLD
+Q2 2025 level (92%),CAPM,8.3,114.48,85.99,162.26,BUY
+Q2 2025 level (92%),own history,25.74,51.22,43.89,61.4,SELL
+Q2 2025 level (92%),price-implied,14.85,79.54,63.64,104.13,HOLD

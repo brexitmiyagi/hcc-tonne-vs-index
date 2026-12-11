@@ -1,0 +1,25 @@
+{
+ "beta": 0.7122427684341411,
+ "capm": 0.08300561590165732,
+ "hist_median": 0.2574312862362996,
+ "votes": {
+  "today (69%)": [
+   "HOLD",
+   "SELL",
+   "HOLD"
+  ],
+  "halfway back (80%)": [
+   "HOLD",
+   "SELL",
+   "HOLD"
+  ],
+  "Q2 2025 level (92%)": [
+   "BUY",
+   "SELL",
+   "HOLD"
+  ]
+ },
+ "value_capm_base": 61.635323318863875,
+ "target": 66.43140129224395,
+ "relativity_priced_in": 0.7679252453405894
+}

@@ -1,0 +1,37 @@
+{
+ "rows": [
+  [
+   "Whitehaven buys Blackwater and Daunia from BMA (100%)",
+   3200.0,
+   4100.0,
+   10.9,
+   14.0,
+   185,
+   237
+  ],
+  [
+   "Glencore buys 77% of Teck's Elk Valley Resources",
+   9000.0,
+   9000.0,
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Dhilmar buys Anglo American's Australian steelmaking coal",
+   2300.0,
+   3875.0,
+   "",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "hcc_per_reserve": 25.035132576270446,
+ "hcc_per_annual": 347.3648191921949,
+ "hcc_at_whitehaven": [
+  43.92530580377076,
+  55.785755712878654
+ ]
+}

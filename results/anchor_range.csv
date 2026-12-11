@@ -1,0 +1,31 @@
+path,sample,percentile,anchor_usd_mt
+69%,all ten,p80,203.2
+69%,all ten,p85,222.2
+69%,all ten,p90,228.6
+69%,without Glencore,p80,214.2
+69%,without Glencore,p85,226.9
+69%,without Glencore,p90,236.1
+69%,without Alpha,p80,192.4
+69%,without Alpha,p85,200.8
+69%,without Alpha,p90,214.8
+69%,with Mongolia,p80,186.1
+69%,with Mongolia,p85,196.1
+69%,with Mongolia,p90,217.9
+69%,missing high-cost tons,p80,226.8
+69%,missing high-cost tons,p85,241.9
+69%,missing high-cost tons,p90,255.9
+79%,all ten,p80,196.3
+79%,all ten,p85,201.3
+79%,all ten,p90,208.0
+79%,without Glencore,p80,198.5
+79%,without Glencore,p85,205.4
+79%,without Glencore,p90,221.2
+79%,without Alpha,p80,187.2
+79%,without Alpha,p85,194.3
+79%,without Alpha,p90,199.8
+79%,with Mongolia,p80,181.8
+79%,with Mongolia,p85,190.2
+79%,with Mongolia,p90,200.4
+79%,missing high-cost tons,p80,205.3
+79%,missing high-cost tons,p85,231.3
+79%,missing high-cost tons,p90,255.9

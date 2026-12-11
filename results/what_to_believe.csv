@@ -1,0 +1,5 @@
+input,central_case,needed_for_price
+Long-term premium low-vol (69% / 79% paths),$229 / $208,$248 / $227
+"High Vol A relativity, flat",69% then 50/50 recovery to 79%,76%
+"Mine 7 realization, flat for life",100% (25% chance of a slide to 86%),115%
+Discount rate,8.30%,4.67%

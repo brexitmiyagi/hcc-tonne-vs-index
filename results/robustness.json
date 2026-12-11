@@ -1,0 +1,71 @@
+{
+ "flex_dist": [
+  29.20778690763838,
+  35.59076598967857,
+  50.68945637880014,
+  70.77559831679189,
+  88.80826823944126
+ ],
+ "plv_2026": 242.72784768266672,
+ "lv_2026": 199.04014375513265,
+ "grade": 0.8183333333333332,
+ "above_graded": 4,
+ "cases": [
+  [
+   "Base: brokers, 10% flexible cost",
+   41.55,
+   44.68,
+   -43.4,
+   "SELL/SELL/HOLD",
+   "SELL"
+  ],
+  [
+   "Brokers read as a lower grade",
+   112.45,
+   121.46,
+   53.1,
+   "BUY/SELL/HOLD",
+   "HOLD"
+  ],
+  [
+   "25% flexible cost and idling",
+   53.04,
+   57.12,
+   -27.8,
+   "SELL/SELL/HOLD",
+   "SELL"
+  ],
+  [
+   "Lower grade plus flexible cost and idling",
+   106.86,
+   115.41,
+   45.5,
+   "HOLD/SELL/HOLD",
+   "HOLD"
+  ],
+  [
+   "Australian government deck",
+   44.37,
+   47.73,
+   -39.6,
+   "SELL/SELL/HOLD",
+   "SELL"
+  ],
+  [
+   "Government deck, flexible cost and idling",
+   54.43,
+   58.62,
+   -25.9,
+   "HOLD/SELL/HOLD",
+   "HOLD"
+  ],
+  [
+   "Spot held flat (check)",
+   124.1,
+   134.08,
+   69.0,
+   "BUY/SELL/HOLD",
+   "HOLD"
+  ]
+ ]
+}

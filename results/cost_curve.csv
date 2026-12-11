@@ -1,0 +1,41 @@
+case,producer,mt,breakeven_plv
+69_cash,Glencore steelmaking coal (Elk Valley and Australia),31.0,134.7
+69_cash,Whitehaven Queensland (Blackwater and Daunia),15.9,135.0
+69_cash,BHP Mitsubishi Alliance (Queensland),37.3,149.0
+69_cash,Warrior Met Coal,10.9406511,166.0
+69_cash,Stanmore (Queensland),13.1,166.2
+69_cash,Core Natural Resources met,7.611282150000001,180.5
+69_cash,Coronado Australia (Curragh),10.8,185.3
+69_cash,Ramaco,2.9211357000000002,211.6
+69_cash,Alpha Metallurgical,11.1946629,216.0
+69_cash,Peabody seaborne met,9.0,242.4
+69_full,Whitehaven Queensland (Blackwater and Daunia),15.9,146.0
+69_full,BHP Mitsubishi Alliance (Queensland),37.3,158.2
+69_full,Stanmore (Queensland),13.1,179.8
+69_full,Warrior Met Coal,10.9406511,180.6
+69_full,Coronado Australia (Curragh),10.8,196.9
+69_full,Core Natural Resources met,7.611282150000001,205.8
+69_full,Glencore steelmaking coal (Elk Valley and Australia),31.0,205.9
+69_full,Ramaco,2.9211357000000002,237.4
+69_full,Alpha Metallurgical,11.1946629,241.6
+69_full,Peabody seaborne met,9.0,269.3
+79_cash,Glencore steelmaking coal (Elk Valley and Australia),31.0,134.7
+79_cash,Whitehaven Queensland (Blackwater and Daunia),15.9,135.0
+79_cash,BHP Mitsubishi Alliance (Queensland),37.3,149.0
+79_cash,Warrior Met Coal,10.9406511,151.9
+79_cash,Core Natural Resources met,7.611282150000001,159.9
+79_cash,Stanmore (Queensland),13.1,166.2
+79_cash,Coronado Australia (Curragh),10.8,185.3
+79_cash,Ramaco,2.9211357000000002,190.2
+79_cash,Alpha Metallurgical,11.1946629,196.8
+79_cash,Peabody seaborne met,9.0,242.4
+79_full,Whitehaven Queensland (Blackwater and Daunia),15.9,146.0
+79_full,BHP Mitsubishi Alliance (Queensland),37.3,158.2
+79_full,Warrior Met Coal,10.9406511,165.3
+79_full,Stanmore (Queensland),13.1,179.8
+79_full,Core Natural Resources met,7.611282150000001,182.3
+79_full,Coronado Australia (Curragh),10.8,196.9
+79_full,Glencore steelmaking coal (Elk Valley and Australia),31.0,205.9
+79_full,Ramaco,2.9211357000000002,213.4
+79_full,Alpha Metallurgical,11.1946629,220.1
+79_full,Peabody seaborne met,9.0,269.3

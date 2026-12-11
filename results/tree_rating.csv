@@ -1,0 +1,4 @@
+rate_basis,rate_pct,value,value_plus_5,value_minus_5,vote
+CAPM,8.3,41.55,31.32,60.51,SELL
+own history,25.74,19.35,16.8,22.85,SELL
+price-implied,0.48,79.54,50.64,82.85,HOLD
